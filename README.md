@@ -69,11 +69,11 @@ Cullan Gorchinsky
 - Prepared the report's methods and results sections
 - Imported the code from VS Code and got it working inside the notebook
 
-Sean Reilly
+Group Member 1
 - Wrote the introduction, motivation and background, including RPS-1 explained with cyber-physical systems and game theory
 - Wrote the discussion sections: approach, challenges, interpretation of results, limitations and societal implications
 
-Jonathan Ferraioli
+Group Member 2
 - Modified and developed the second-stage gesture recognition (image padding and MediaPipe landmark-based gesture rules)
 - Verified gesture recognition across additional test images
 - Wrote the conclusion and proofread the discussion
